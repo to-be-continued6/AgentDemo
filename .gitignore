@@ -6,5 +6,15 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
-.venv
+# 所有 . 开头的目录（只忽略文件夹，不忽略文件）
+.*/
+
+# environment
+.env
+
+# runtime data
+memory_data/
+*.db
+.env.local
+.env.*.local
+
